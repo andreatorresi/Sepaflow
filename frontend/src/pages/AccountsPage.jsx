@@ -1,8 +1,8 @@
 import React, { useState } from 'react';
-import { Card, CardContent, CardHeader, CardTitle } from '../ui/card';
-import { Button } from '../ui/button';
-import { Badge } from '../ui/badge';
-import { Input } from '../ui/input';
+import { Card, CardContent, CardHeader, CardTitle } from '../components/ui/card';
+import { Button } from '../components/ui/button';
+import { Badge } from '../components/ui/badge';
+import { Input } from '../components/ui/input';
 import {
   Dialog,
   DialogContent,
@@ -11,8 +11,8 @@ import {
   DialogHeader,
   DialogTitle,
   DialogTrigger,
-} from '../ui/dialog';
-import { Label } from '../ui/label';
+} from '../components/ui/dialog';
+import { Label } from '../components/ui/label';
 import {
   PlusCircle,
   Building2,
@@ -27,8 +27,8 @@ import {
   DropdownMenuContent,
   DropdownMenuItem,
   DropdownMenuTrigger,
-} from '../ui/dropdown-menu';
-import { mockBankAccounts } from '../../data/mockData';
+} from '../components/ui/dropdown-menu';
+import { mockBankAccounts } from '../data/mockData';
 
 const AccountsPage = () => {
   const [accounts, setAccounts] = useState(mockBankAccounts);

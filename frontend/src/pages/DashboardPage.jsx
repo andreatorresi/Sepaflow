@@ -1,8 +1,8 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Card, CardContent, CardHeader, CardTitle } from '../ui/card';
-import { Button } from '../ui/button';
-import { Badge } from '../ui/badge';
+import { Card, CardContent, CardHeader, CardTitle } from '../components/ui/card';
+import { Button } from '../components/ui/button';
+import { Badge } from '../components/ui/badge';
 import {
   ArrowUpRight,
   ArrowDownRight,
@@ -15,8 +15,8 @@ import {
   PlusCircle,
   Calendar
 } from 'lucide-react';
-import { mockStats, mockTransfers, mockBankAccounts, transferStatuses } from '../../data/mockData';
-import { useAuth } from '../../context/AuthContext';
+import { mockStats, mockTransfers, mockBankAccounts, transferStatuses } from '../data/mockData';
+import { useAuth } from '../context/AuthContext';
 
 const DashboardPage = () => {
   const { user } = useAuth();

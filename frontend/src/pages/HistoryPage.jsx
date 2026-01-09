@@ -1,6 +1,6 @@
 import React from 'react';
-import { Card, CardContent, CardHeader, CardTitle } from '../ui/card';
-import { Badge } from '../ui/badge';
+import { Card, CardContent, CardHeader, CardTitle } from '../components/ui/card';
+import { Badge } from '../components/ui/badge';
 import {
   Table,
   TableBody,
@@ -8,12 +8,12 @@ import {
   TableHead,
   TableHeader,
   TableRow,
-} from '../ui/table';
+} from '../components/ui/table';
 import {
   History,
   Send
 } from 'lucide-react';
-import { mockTransfers, mockXmlBatches, transferStatuses } from '../../data/mockData';
+import { mockTransfers, mockXmlBatches, transferStatuses } from '../data/mockData';
 
 const HistoryPage = () => {
   const completedTransfers = mockTransfers.filter(t => t.status === 'completed');

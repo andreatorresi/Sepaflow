@@ -1,6 +1,6 @@
 import React from 'react';
-import { Card, CardContent, CardHeader, CardTitle } from '../ui/card';
-import { Badge } from '../ui/badge';
+import { Card, CardContent, CardHeader, CardTitle } from '../components/ui/card';
+import { Badge } from '../components/ui/badge';
 import {
   Table,
   TableBody,
@@ -8,12 +8,12 @@ import {
   TableHead,
   TableHeader,
   TableRow,
-} from '../ui/table';
+} from '../components/ui/table';
 import {
   CalendarClock,
   Send
 } from 'lucide-react';
-import { mockTransfers, transferStatuses } from '../../data/mockData';
+import { mockTransfers, transferStatuses } from '../data/mockData';
 
 const ScheduledPage = () => {
   const scheduledTransfers = mockTransfers.filter(t => t.status === 'scheduled');

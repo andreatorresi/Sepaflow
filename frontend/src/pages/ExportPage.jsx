@@ -1,16 +1,16 @@
 import React, { useState } from 'react';
-import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '../ui/card';
-import { Button } from '../ui/button';
-import { Badge } from '../ui/badge';
-import { Checkbox } from '../ui/checkbox';
-import { Label } from '../ui/label';
+import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '../components/ui/card';
+import { Button } from '../components/ui/button';
+import { Badge } from '../components/ui/badge';
+import { Checkbox } from '../components/ui/checkbox';
+import { Label } from '../components/ui/label';
 import {
   Select,
   SelectContent,
   SelectItem,
   SelectTrigger,
   SelectValue,
-} from '../ui/select';
+} from '../components/ui/select';
 import {
   Table,
   TableBody,
@@ -18,7 +18,7 @@ import {
   TableHead,
   TableHeader,
   TableRow,
-} from '../ui/table';
+} from '../components/ui/table';
 import {
   FileCode2,
   Download,
@@ -28,7 +28,7 @@ import {
   Send,
   Building2
 } from 'lucide-react';
-import { mockTransfers, mockXmlBatches, mockBankAccounts, transferStatuses } from '../../data/mockData';
+import { mockTransfers, mockXmlBatches, mockBankAccounts, transferStatuses } from '../data/mockData';
 
 const ExportPage = () => {
   const [selectedTransfers, setSelectedTransfers] = useState([]);

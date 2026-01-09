@@ -1,7 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Button } from '../ui/button';
-import { Card, CardContent } from '../ui/card';
+import { Button } from '../components/ui/button';
+import { Card, CardContent } from '../components/ui/card';
 import { 
   ArrowRight, 
   Building2, 
@@ -12,7 +12,7 @@ import {
   CheckCircle2,
   HelpCircle
 } from 'lucide-react';
-import { companyData } from '../../data/mockData';
+import { companyData } from '../data/mockData';
 
 const AboutPage = () => {
   const features = [
